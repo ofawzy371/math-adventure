@@ -211,6 +211,7 @@
     var h = '<div class="scroll"><div class="hero">' +
       '<div class="mascot">' + A.iconW('fox', 54) + '</div>' +
       '<h1>' + tr('title') + '</h1><p>' + tr('sub') + '</p>' +
+      '<div class="teacher-credit" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#fff;border-radius:18px;padding:7px 12px;box-shadow:0 3px 0 rgba(120,90,60,.13),0 6px 15px rgba(120,90,60,.08);color:#302319;font-size:15px;line-height:1.4;margin-top:10px"><span style="display:grid;place-items:center;width:29px;height:29px;border-radius:50%;background:#ffecd7;color:#885126"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20c-2.5-2-6.3-2.5-9-1V5c2.7-1.5 6.5-1 9 1 2.5-2 6.3-2.5 9-1v14c-2.7-1.5-6.5-1-9 1Zm0 0V6"/></svg></span><b lang="ar" dir="rtl">الأستاذة سالي مختار</b></div>' +
       '<div class="hrow">' +
       '<button class="pill" id="langBtn">' + A.iconW('globe', 17) + ' ' + (S.lang === 'ar' ? 'English' : 'عربي') + '</button>' +
       '<button class="pill ' + (S.sound ? 'on' : '') + '" id="sndBtn">' + A.iconW(S.sound ? 'sound' : 'mute', 17) + ' ' + tr('sound') + ' ' + (S.sound ? tr('on') : tr('off')) + '</button>' +
