@@ -9,8 +9,7 @@
 <meta name="description" content="لعبة حساب تعليمية من KG1 لأربع ابتدائي — عربي وإنجليزي">
 <title>مغامرة الحساب — Math Adventure</title>
 <link rel="manifest" href="manifest.json">
-<link rel="apple-touch-icon" href="icon-192.png">
-<link rel="icon" href="icon-192.png">
+<link rel="icon" href="data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect width=%2240%22 height=%2240%22 rx=%229%22 fill=%22%23fff7ec%22/%3E%3Crect x=%225%22 y=%2211%22 width=%229%22 height=%2218%22 rx=%223%22 fill=%22%23ffc23c%22/%3E%3Crect x=%2216%22 y=%2211%22 width=%229%22 height=%2218%22 rx=%223%22 fill=%22%232fb27a%22/%3E%3Crect x=%2227%22 y=%2211%22 width=%229%22 height=%2218%22 rx=%223%22 fill=%22%233fa9f5%22/%3E%3C/svg%3E">
 <style>
 :root{
   --cream:#fff7ec; --card:#ffffff; --ink:#2b2118; --ink2:#7a6a5c; --line:#f0ddc9;
@@ -123,7 +122,7 @@ button{font-family:inherit;border:0;background:none;color:inherit;cursor:pointer
 /* ---------- play ---------- */
 .playwrap{flex:1;min-height:0;display:flex;flex-direction:column;padding:0 14px calc(10px + env(safe-area-inset-bottom))}
 .qcard{background:#fff;border-radius:24px;padding:18px 14px 14px;box-shadow:var(--sh);margin-top:6px;
-  flex:0 0 auto;display:flex;flex-direction:column;justify-content:center}
+  flex:0 0 auto;min-height:34vh;display:flex;flex-direction:column;justify-content:center}
 .qprompt{font-size:20px;font-weight:900;text-align:center;line-height:1.5;min-height:34px}
 .qprompt .big{font-size:26px}
 .eq{display:inline-block;direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
@@ -143,7 +142,7 @@ button{font-family:inherit;border:0;background:none;color:inherit;cursor:pointer
 .speaker{display:flex;justify-content:center;margin-top:8px}
 .speaker button{background:#fff3e0;border-radius:99px;padding:8px 14px;font-weight:800;font-size:13px;
   display:flex;align-items:center;gap:6px;box-shadow:var(--sh-sm)}
-.ansarea{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:8px;padding:10px 0}
+.ansarea{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;padding:10px 0 6px}
 .mcq{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .opt{background:#fff;border-radius:18px;padding:16px 10px;font-weight:900;font-size:24px;
   box-shadow:var(--sh);min-height:62px;display:grid;place-items:center;transition:transform .08s;line-height:1.1}
